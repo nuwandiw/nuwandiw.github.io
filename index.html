@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edex Academy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fb;
+            color: #2c3e50;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: white;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo h1 {
+            margin: 0;
+            font-size: 24px;
+            color: #2c5d8a;
+        }
+
+        .logo span {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #2c5d8a;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            background: linear-gradient(to right, #f5f8fb, #eaf1f7);
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .buttons a {
+            padding: 12px 20px;
+            margin-right: 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #2c5d8a;
+            color: white;
+        }
+
+        .btn-secondary {
+            border: 1px solid #2c5d8a;
+            color: #2c5d8a;
+        }
+
+        /* Image */
+        .hero img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        /* Features */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            background: #ffffff;
+        }
+
+        .feature {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Schedule Section */
+        .schedule {
+            margin: 40px;
+            padding: 30px;
+            background: #dfeaf5;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .schedule h3 {
+            margin: 0;
+        }
+
+        .schedule a {
+            background: #f4b942;
+            color: black;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+            }
+
+            .hero img {
+                width: 100%;
+                margin-top: 20px;
+            }
+
+            .features {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Edex Academy</h1>
+            <span>The nexus of learning</span>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Subject Experts</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Learn Onsite & Online<br>with Edex Academy</h2>
+            <p>Safe, Secure, and Quality Education for All.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn-primary">Teach With Us</a>
+                <a href="#" class="btn-secondary">View Class Schedule</a>
+            </div>
+        </div>
+
+        <!-- Replace with your image file -->
+        <img src="hero.jpg" alt="Students and Teacher">
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature">🛡️ Child Safety First</div>
+        <div class="feature">🎓 Expert Instructors</div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="schedule">
+        <h3>Check Our Class Schedule</h3>
+        <a href="#">View Timetable</a>
+    </section>
+
+</body>
+</html>
